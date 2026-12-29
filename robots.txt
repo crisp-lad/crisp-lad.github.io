@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://crisp-lad.github.io/lanchester-sim/sitemap.xml
