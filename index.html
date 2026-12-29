@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>crisp-lad: web projects</title>
+<meta name="description" content="Web projects by crisp-lad, including a free interactive simulator of Lanchester's laws of combat.">
+<link rel="canonical" href="https://crisp-lad.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="crisp-lad: web projects">
+<meta property="og:description" content="Web projects by crisp-lad, including a free interactive simulator of Lanchester's laws of combat.">
+<meta property="og:url" content="https://crisp-lad.github.io/">
+<meta property="og:image" content="https://crisp-lad.github.io/lanchester-sim/social.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='5' cy='8' r='4' fill='%23257de0'/><circle cx='11' cy='8' r='4' fill='%23f47230'/></svg>">
+<style>
+:root { color-scheme: light dark; --page: #f9f9f9; --surface: #fff; --ink: #191919; --ink-2: #666; --line: #dcdcdc; }
+@media (prefers-color-scheme: dark) {
+  :root { --page: #0b0b0b; --surface: #191919; --ink: #efefef; --ink-2: #a6a6a6; --line: #383838; }
+}
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 760px; padding: 64px 20px 48px; background: var(--page); color: var(--ink); font: 17px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+h1 { margin: 0; font-size: 40px; line-height: 1.1; }
+h2 { margin: 0 0 6px; font-size: 22px; line-height: 1.25; }
+p { margin: 0; }
+header p { margin-top: 8px; color: var(--ink-2); }
+a { color: inherit; text-underline-offset: 3px; }
+.project { margin: 36px 0; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.project img { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 450; object-fit: cover; object-position: bottom; background: #fff; }
+.text { padding: 20px 22px 22px; }
+.links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; margin-top: 18px; }
+.open { padding: 9px 18px; border-radius: 8px; background: var(--ink); color: var(--surface); text-decoration: none; }
+.open:hover { opacity: .85; }
+:focus-visible { outline: 3px solid #257de0; outline-offset: 3px; }
+@media (max-width: 500px) { body { padding-top: 36px; } h1 { font-size: 32px; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>crisp-lad</h1>
+  <p>Things I've made for the web.</p>
+</header>
+<main>
+  <article class="project">
+    <img src="/lanchester-sim/social.png" width="1200" height="630" alt="Blue and orange armies of dots firing at each other">
+    <div class="text">
+      <h2>Lanchester's Laws Battle Simulator</h2>
+      <p>Set up two armies, watch them fight, and compare each random battle with what Lanchester's laws predict. Includes 21 ready-made battles and a map of who wins.</p>
+      <p class="links"><a class="open" href="/lanchester-sim/">Open the simulator</a> <a href="https://github.com/crisp-lad/lanchester-sim">Source code</a></p>
+    </div>
+  </article>
+</main>
+<footer><a href="https://github.com/crisp-lad">More on GitHub</a></footer>
+</body>
+</html>
